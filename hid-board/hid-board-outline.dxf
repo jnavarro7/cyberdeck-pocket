@@ -1,0 +1,380 @@
+  0
+SECTION
+  2
+HEADER
+  9
+$ACADVER
+  1
+AC1009
+  9
+$ANGDIR
+  70
+0
+  9
+$CECOLOR
+  62
+256
+  9
+$CELTYPE
+  6
+BYLAYER
+  9
+$EXTMIN
+  10
+0.0
+  20
+0.0
+  9
+$EXTMAX
+  10
+2.3622
+  20
+1.7717
+  9
+$FILLMODE
+  70
+1
+  9
+$MIRRTEXT
+  70
+0
+  0
+ENDSEC
+  0
+SECTION
+  2
+TABLES
+  0
+TABLE
+  2
+LAYER
+  70
+23
+  0
+LAYER
+  2
+Board_Outline
+  70
+64
+  62
+21
+  6
+CONTINUOUS
+  0
+ENDTAB
+  0
+ENDSEC
+  0
+SECTION
+  2
+ENTITIES
+  0
+POLYLINE
+  8
+Board_Outline
+  6
+CONTINUOUS
+  66
+1
+  70
+0
+  40
+0.006
+  41
+0.006
+  0
+VERTEX
+  8
+Board_Outline
+  10
+0.0787
+  20
+0.0
+  42
+0
+  0
+VERTEX
+  8
+Board_Outline
+  10
+2.2835
+  20
+0.0
+  42
+0
+  0
+VERTEX
+  8
+Board_Outline
+  10
+2.3038
+  20
+0.0027
+  42
+0
+  0
+VERTEX
+  8
+Board_Outline
+  10
+2.3228
+  20
+0.0105
+  42
+0
+  0
+VERTEX
+  8
+Board_Outline
+  10
+2.3391
+  20
+0.0231
+  42
+0
+  0
+VERTEX
+  8
+Board_Outline
+  10
+2.3517
+  20
+0.0394
+  42
+0
+  0
+VERTEX
+  8
+Board_Outline
+  10
+2.3595
+  20
+0.0584
+  42
+0
+  0
+VERTEX
+  8
+Board_Outline
+  10
+2.3622
+  20
+0.0787
+  42
+0
+  0
+VERTEX
+  8
+Board_Outline
+  10
+2.3622
+  20
+1.6929
+  42
+0
+  0
+VERTEX
+  8
+Board_Outline
+  10
+2.3595
+  20
+1.7133
+  42
+0
+  0
+VERTEX
+  8
+Board_Outline
+  10
+2.3517
+  20
+1.7323
+  42
+0
+  0
+VERTEX
+  8
+Board_Outline
+  10
+2.3391
+  20
+1.7486
+  42
+0
+  0
+VERTEX
+  8
+Board_Outline
+  10
+2.3228
+  20
+1.7611
+  42
+0
+  0
+VERTEX
+  8
+Board_Outline
+  10
+2.3038
+  20
+1.769
+  42
+0
+  0
+VERTEX
+  8
+Board_Outline
+  10
+2.2835
+  20
+1.7717
+  42
+0
+  0
+VERTEX
+  8
+Board_Outline
+  10
+0.0787
+  20
+1.7717
+  42
+0
+  0
+VERTEX
+  8
+Board_Outline
+  10
+0.0584
+  20
+1.769
+  42
+0
+  0
+VERTEX
+  8
+Board_Outline
+  10
+0.0394
+  20
+1.7611
+  42
+0
+  0
+VERTEX
+  8
+Board_Outline
+  10
+0.0231
+  20
+1.7486
+  42
+0
+  0
+VERTEX
+  8
+Board_Outline
+  10
+0.0105
+  20
+1.7323
+  42
+0
+  0
+VERTEX
+  8
+Board_Outline
+  10
+0.0027
+  20
+1.7133
+  42
+0
+  0
+VERTEX
+  8
+Board_Outline
+  10
+0.0
+  20
+1.6929
+  42
+0
+  0
+VERTEX
+  8
+Board_Outline
+  10
+0.0
+  20
+0.0787
+  42
+0
+  0
+VERTEX
+  8
+Board_Outline
+  10
+0.0027
+  20
+0.0584
+  42
+0
+  0
+VERTEX
+  8
+Board_Outline
+  10
+0.0105
+  20
+0.0394
+  42
+0
+  0
+VERTEX
+  8
+Board_Outline
+  10
+0.0231
+  20
+0.0231
+  42
+0
+  0
+VERTEX
+  8
+Board_Outline
+  10
+0.0394
+  20
+0.0105
+  42
+0
+  0
+VERTEX
+  8
+Board_Outline
+  10
+0.0584
+  20
+0.0027
+  42
+0
+  0
+VERTEX
+  8
+Board_Outline
+  10
+0.0787
+  20
+0.0
+  42
+0
+  0
+SEQEND
+  0
+ENDSEC
+  0
+EOF

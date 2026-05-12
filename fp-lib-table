@@ -1,0 +1,5 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "CM5IO") (type "KiCad") (uri "${KIPRJMOD}/CM5IO.pretty") (options "") (descr ""))
+	(lib (name "10142890-030A3EHLF") (type "KiCad") (uri "${KIPRJMOD}/local-library/10142890-030A3EHLF") (options "") (descr ""))
+)

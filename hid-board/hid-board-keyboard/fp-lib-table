@@ -1,0 +1,6 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "10142890-030A3EHLF") (type "KiCad") (uri "/Users/jn/Documents/GitHub/cm5-pocket-io-board/local-library/10142890-030A3EHLF") (options "") (descr ""))
+	(lib (name "10142886-030A2EHLF") (type "KiCad") (uri "/Users/jn/Documents/GitHub/cm5-pocket-io-board/hid-board/local-library/10142886-030A2EHLF") (options "") (descr ""))
+	(lib (name "B3U-1000P") (type "KiCad") (uri "/Users/jn/Documents/GitHub/cm5-pocket-io-board/hid-board/local-library/B3U-1000P") (options "") (descr ""))
+)
